@@ -1,0 +1,18 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ezrabusiness.autocrew",
+      "sha256_cert_fingerprints": ["EB:FB:28:4A:46:49:3F:07:A5:4A:E4:B3:3F:41:05:27:E2:21:96:A2:C5:FA:2A:5D:B2:5B:1C:C4:73:D8:4F:80"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ezrabusiness.autocrew.provider",
+      "sha256_cert_fingerprints": ["EB:FB:28:4A:46:49:3F:07:A5:4A:E4:B3:3F:41:05:27:E2:21:96:A2:C5:FA:2A:5D:B2:5B:1C:C4:73:D8:4F:80"]
+    }
+  }
+]
